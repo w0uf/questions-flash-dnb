@@ -23,6 +23,7 @@ exact est la fonction `generer_question()` de `qf_dnb_session.php`.
 | `carres` | Carrés de 1 à 12 | 1,2 |
 | `fractions_decimales` | Fractions simples ⇄ Décimaux (1/2, 1/4, 3/4...) | 1,1 |
 | `comparer_decimaux` | Comparer et calculer avec décimaux (y compris négatifs) | 1,0 |
+| `carre_magique_relatifs` | Carré magique de relatifs (ajouter, soustraire) | 1,9 |
 | `calculer_fractions` | Simplifier, comparer, calculer avec fractions (et conversions fraction ⇄ pourcentage) | 2,0 |
 | `pourcentages` | Pourcentages simples (100%, 50%, 25%, 10%, 1%) | 1,3 |
 | `ecritures_multiples` | Écritures multiples d'un nombre (1,2 = 12/10 = 6/5...) | 1,6 |
@@ -83,4 +84,4 @@ exact est la fonction `generer_question()` de `qf_dnb_session.php`.
 | --- | --- | --- |
 | `algorithmique` | Interpréter suite d'instructions (calcul, déplacement, construction) | 1,6 |
 
-**Total : 46 automatismes** répartis en 5 thèmes.
+**Total : 47 automatismes** répartis en 5 thèmes.

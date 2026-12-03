@@ -3,6 +3,18 @@
 Historique repris de la page en production
 (<https://site2wouf.fr/questions_flash_dnb.php>), dont ce dépôt est l'export.
 
+## 1.4.0 — 3 décembre 2026
+
+- **Nouvel automatisme** (46 → 47) : « Carré magique de relatifs ». Une grille 3 × 3 de
+  nombres relatifs (de −15 à 15, tous différents) à compléter en ajoutant et en
+  soustrayant. Les cases vides sont choisies pour que la grille se résolve **pas à pas** :
+  à chaque étape, une ligne, une colonne ou une diagonale n'a plus qu'une case inconnue.
+  Trois variantes : trois cases, quatre cases, et la somme magique donnée sans aucune ligne
+  complète. La correction numérote les cases dans l'ordre où on les trouve et écrit chaque
+  étape sous forme d'égalité.
+- La grille porte ses styles en ligne : elle s'affiche à l'identique dans la session et sur
+  la fiche imprimable, où l'élève écrit directement dans les cases vides.
+
 ## 1.3.0 — 19 septembre 2026
 
 - **Nouveaux automatismes** (44 → 46) : « Image et antécédent » (notation f(x), lecture

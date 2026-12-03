@@ -19,6 +19,7 @@ $automatismes_config = [
             'carres' => ['nom' => 'Carrés de 1 à 12', 'ready' => true],
             'fractions_decimales' => ['nom' => 'Fractions simples ⇄ Décimaux (1/2, 1/4, 3/4...)', 'ready' => true],
             'comparer_decimaux' => ['nom' => 'Comparer et calculer avec décimaux (y compris négatifs)', 'ready' => true],
+            'carre_magique_relatifs' => ['nom' => 'Carré magique de relatifs (ajouter, soustraire)', 'ready' => true],
             'calculer_fractions' => ['nom' => 'Simplifier, comparer, calculer avec fractions (et conversions fraction ⇄ pourcentage)', 'ready' => true ],
             'pourcentages' => ['nom' => 'Pourcentages simples (100%, 50%, 25%, 10%, 1%)', 'ready' => true],
             'ecritures_multiples' => ['nom' => 'Écritures multiples d\'un nombre (1,2 = 12/10 = 6/5...)', 'ready' => true],
@@ -123,6 +124,7 @@ $dnb_difficulte_base = [
     'ecritures_multiples'          => 1.6,
     'priorites'                    => 1.4,
     'calcul_astucieux'             => 1.6,
+    'carre_magique_relatifs'       => 1.9,
     'programme_calcul'             => 1.7, // 🆕 (à venir)
     'puissances'                   => 1.7, // 🆕 (à venir)
     'notation_scientifique'        => 1.8,

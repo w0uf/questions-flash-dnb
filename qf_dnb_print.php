@@ -49,6 +49,7 @@ require_once('functions/tables.php');
 require_once('functions/calcul_mental.php');
 require_once('functions/priorites.php');
 require_once('functions/calcul_astucieux.php');
+require_once('functions/carre_magique_relatifs.php');
 require_once('functions/puissances.php');
 require_once('functions/programme_calcul.php');
 require_once('functions/etendue.php');
@@ -113,6 +114,7 @@ function generer_question_print($auto) {
         case 'calcul_mental':        return generer_calcul_mental();
         case 'priorites':            return generer_priorites();
         case 'calcul_astucieux':     return generer_calcul_astucieux();
+        case 'carre_magique_relatifs': return generer_carre_magique_relatifs();
         case 'image_antecedent':     return generer_image_antecedent();
         case 'puissances':           return generer_puissances();
         case 'programme_calcul':     return generer_programme_calcul();

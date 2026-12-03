@@ -67,6 +67,7 @@ require_once('functions/tables.php');
 require_once('functions/calcul_mental.php');
 require_once('functions/priorites.php');
 require_once('functions/calcul_astucieux.php');
+require_once('functions/carre_magique_relatifs.php');
 require_once('functions/puissances.php');
 require_once('functions/programme_calcul.php');
 require_once('functions/etendue.php');
@@ -99,6 +100,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !isset($_SESSION['dnb_active'])) {
     unset($_SESSION['operations_n_pool']);
     unset($_SESSION['divisibilite_pool']);
     unset($_SESSION['calcul_astucieux_pool']);
+    unset($_SESSION['carre_magique_pool']);
     unset($_SESSION['ia_pool']);
     unset($_SESSION['mediane_effectifs']);
     unset($_SESSION['notation_scientifique_pool']);
@@ -229,6 +231,8 @@ function generer_question($auto) {
             return generer_priorites();
         case 'calcul_astucieux':
             return generer_calcul_astucieux();
+        case 'carre_magique_relatifs':
+            return generer_carre_magique_relatifs();
         case 'image_antecedent':
             return generer_image_antecedent();
         case 'puissances':
