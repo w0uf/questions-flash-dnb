@@ -14,6 +14,7 @@ Historique repris de la page en production
   étape sous forme d'égalité.
 - La grille porte ses styles en ligne : elle s'affiche à l'identique dans la session et sur
   la fiche imprimable, où l'élève écrit directement dans les cases vides.
+- Archivée sur Zenodo : DOI de version [10.5281/zenodo.24781302](https://doi.org/10.5281/zenodo.24781302).
 
 ## 1.3.0 — 19 septembre 2026
 
